@@ -1,3 +1,6 @@
+-- approach:
+-- apply the recursive CTE to generate all possible combinations of task_id and subtasks_count,
+-- then remove duplicate combinations and then filter out the executed ones using join.
 WITH RECURSIVE SER AS (
     -- 1. Base Case (Initial Row)
     SELECT 
